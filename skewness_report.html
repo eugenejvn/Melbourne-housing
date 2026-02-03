@@ -1,0 +1,23 @@
+---
+title: datatables
+header-include: |
+  <link href="skewness_report_files/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet" />
+  <script src="skewness_report_files/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+  <link href="skewness_report_files/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet" />
+  <script src="skewness_report_files/datatables-binding-0.34.0/datatables.js"></script>
+  <script src="skewness_report_files/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+  <link href="skewness_report_files/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet" />
+  <link href="skewness_report_files/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet" />
+  <script src="skewness_report_files/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+  <link href="skewness_report_files/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet" />
+  <script src="skewness_report_files/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+head: |2+
+
+background-color: white
+
+---
+<div id="htmlwidget_container">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-f538e6ce6d85f69fcdb2" style="width:100%;height:auto;"></div>
+</div>
+<script type="application/json" data-for="htmlwidget-f538e6ce6d85f69fcdb2">{"x":{"filter":"none","vertical":false,"data":[["Id","MSSubClass","LotFrontage","LotArea","OverallQual","OverallCond","YearBuilt","YearRemodAdd","MasVnrArea","BsmtFinSF1","BsmtFinSF2","BsmtUnfSF","TotalBsmtSF","X1stFlrSF","X2ndFlrSF","LowQualFinSF","GrLivArea","BsmtFullBath","BsmtHalfBath","FullBath","HalfBath","BedroomAbvGr","KitchenAbvGr","TotRmsAbvGrd","Fireplaces","GarageYrBlt","GarageCars","GarageArea","WoodDeckSF","OpenPorchSF","EnclosedPorch","X3SsnPorch","ScreenPorch","PoolArea","MiscVal","MoSold","YrSold","SalePrice","SalePrice_log","SalePrice_sqrt","SalePrice_cbrt"],[0,0.2484857053382155,-0.7269085500559304,-0.1371222721746906,0.2164983561191528,0.6916440115184949,-0.6122012114198995,-0.5025277587298279,0.4933971289172675,-0.6171396929809729,2.518510459936633,0.9183783536828793,-5.144083032313261,0.07994954685734562,0.8113599699260027,7.444994096859588,-0.006127642288237468,0.5948423745266017,3.924985577331384,0.03648646621719181,0.6745092520297593,0.2113551098604099,3.8614664841038,0.6749517295759568,0.6482310695385516,-0.6480025121901839,-0.3418453834855581,0.1796112518345601,0.1532212481224326,-0.02334924017692363,2.107936639265511,7.719088343697588,3.143938375486531,14.33360271185083,5.160083979187621,0.2116174587010402,0.09607079217600874,0.1210973913821789,0.1210858574283536,0.9412156371790811,0.6653982015370009]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Feature<\/th>\n      <th>Skewness<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"scrollX":true,"columnDefs":[{"targets":1,"render":"function(data, type, row, meta) {\n  if (type === 'display' && !isNaN(parseFloat(data)) && parseFloat(data) > 1) {\n    return '<span style=\"background-color: orange;\">' + data + '<\/span>';\n  }\n  return data;\n}"},{"className":"dt-right","targets":1},{"name":"Feature","targets":0},{"name":"Skewness","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":["options.columnDefs.0.render"],"jsHooks":[]}</script>
+<script type="application/htmlwidget-sizing" data-for="htmlwidget-f538e6ce6d85f69fcdb2">{"viewer":{"width":"100%","height":"auto","padding":15,"fill":true},"browser":{"width":"100%","height":"auto","padding":40,"fill":false}}</script>
